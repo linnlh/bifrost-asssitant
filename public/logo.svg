@@ -1,0 +1,14 @@
+<svg width="1000" height="152" viewBox="0 0 1000 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M72 120H32L92 60H112L72 120Z" fill="url(#paint0_linear)"/>
+<text x="140" y="120" font-family="Arial, sans-serif" font-size="90" font-weight="bold" fill="black">Bifrost Assistant</text>
+<defs>
+<linearGradient id="paint0_linear" x1="72" y1="60" x2="72" y2="120" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7AEDCF"/>
+<stop offset="0.201333" stop-color="#68CEFA"/>
+<stop offset="0.403244" stop-color="#689CF8"/>
+<stop offset="0.602076" stop-color="#AC57C0"/>
+<stop offset="0.801867" stop-color="#E65659"/>
+<stop offset="1" stop-color="#F2C241"/>
+</linearGradient>
+</defs>
+</svg>
